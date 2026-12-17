@@ -8,11 +8,8 @@
         android:theme="@android:style/Theme.Material.NoActionBar"
         android:label="Home Screen Glass Theme"
         android:allowBackup="false"
-        android:icon="@drawable/ic_launcher"
         android:supportsRtl="true">
-        <activity android:name=".MainActivity" android:exported="true"
-            android:launchMode="singleTask" android:stateNotNeeded="true"
-            android:excludeFromRecents="false">
+        <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
